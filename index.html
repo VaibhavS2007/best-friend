@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To My Favourite Person 🌌</title>
+  <meta name="description" content="A heartfelt, fun, and personal website — just for you, bestie." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Caveat:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════ AURORA CANVAS (global bg layer) ═══════════════ -->
+  <canvas id="aurora-canvas"></canvas>
+
+  <!-- ═══════════════ NAV DOTS ═══════════════ -->
+  <nav class="nav-dots" id="nav-dots">
+    <a href="#landing"    class="dot active" data-label="Hey Bestie"      title="Hey Bestie"></a>
+    <a href="#highlights" class="dot"         data-label="Stars"           title="Stars"></a>
+    <a href="#built-diff" class="dot"         data-label="Built Different" title="Built Different"></a>
+    <a href="#vouchers"   class="dot"         data-label="Vouchers"        title="Vouchers"></a>
+    <a href="#sorry"      class="dot"         data-label="I'm Sorry"       title="I'm Sorry"></a>
+    <a href="#thankyou"   class="dot"         data-label="Thank You"       title="Thank You"></a>
+  </nav>
+
+  <!-- ══════════════════════════════════════════════════════════════════
+       PAGE 1 — LANDING
+  ══════════════════════════════════════════════════════════════════════ -->
+  <section id="landing" class="page page-landing">
+    <div class="stars-layer" id="stars"></div>
+    <div class="landing-content">
+      <div class="aurora-badge">🌌 made just for you</div>
+      <h1 class="landing-title" id="landing-title">
+        Hey, Bestie <span class="wave">👋</span>
+      </h1>
+      <p class="landing-subtitle">
+        I made this whole thing just for you.<br/>
+        <em>Yeah. You.</em>
+      </p>
+      <a href="#highlights" class="btn-primary" id="lets-go-btn">
+        Let's Go <span class="btn-arrow">→</span>
+      </a>
+    </div>
+    <div class="scroll-hint">scroll down ↓</div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════════════════════
+       PAGE 2 — WRITTEN IN THE STARS
+  ══════════════════════════════════════════════════════════════════════ -->
+  <section id="highlights" class="page page-stars">
+    <div class="section-aurora-glow glow-teal"></div>
+    <div class="section-aurora-glow glow-purple"></div>
+    <h2 class="section-title">Written in the Stars ✨</h2>
+    <p class="section-sub">tap a glowing star — each one has something for you</p>
+
+    <div class="starfield-interactive" id="starfield-interactive">
+
+      <div class="i-star" id="is1" style="top:15%; left:12%;"
+        data-color="#00f5d4"
+        data-msg="You show up. Every single time. Without being asked. That's rare.">
+        <div class="istar-glow"></div>✦
+      </div>
+
+      <div class="i-star" id="is2" style="top:22%; left:68%;"
+        data-color="#ff70a6"
+        data-msg="The way you play guitar is genuinely one of my favourite things. I could listen forever.">
+        <div class="istar-glow"></div>★
+      </div>
+
+      <div class="i-star" id="is3" style="top:42%; left:25%;"
+        data-color="#7B2FBE"
+        data-msg="3am and you're still there. That's not normal bestie behaviour. That's being a legend.">
+        <div class="istar-glow"></div>✦
+      </div>
+
+      <div class="i-star" id="is4" style="top:38%; left:75%;"
+        data-color="#26fedc"
+        data-msg="Those Minecraft nights? Peak. We built random stuff and got absolutely nowhere and it was perfect.">
+        <div class="istar-glow"></div>★
+      </div>
+
+      <div class="i-star" id="is5" style="top:62%; left:15%;"
+        data-color="#6cd3fc"
+        data-msg="The Roblox chaos, losing together, laughing at nothing — easily some of my best memories.">
+        <div class="istar-glow"></div>✦
+      </div>
+
+      <div class="i-star" id="is6" style="top:68%; left:55%;"
+        data-color="#ff70a6"
+        data-msg="Video calls with no end time. That's the best kind. Thank you for never rushing.">
+        <div class="istar-glow"></div>★
+      </div>
+
+      <div class="i-star" id="is7" style="top:55%; left:45%;"
+        data-color="#00f5d4"
+        data-msg="You studying on camera while I barely focus? Still productive. Still my favourite kind of session.">
+        <div class="istar-glow"></div>✦
+      </div>
+
+      <div class="i-star" id="is8" style="top:80%; left:30%;"
+        data-color="#7B2FBE"
+        data-msg="You love in the most genuine way — no drama, no conditions. I don't take that for granted.">
+        <div class="istar-glow"></div>★
+      </div>
+
+      <div class="i-star" id="is9" style="top:78%; left:72%;"
+        data-color="#26fedc"
+        data-msg="Honestly? I'm just really glad you're my person. That's all.">
+        <div class="istar-glow"></div>✦
+      </div>
+
+    </div>
+
+    <!-- Star note popup -->
+    <div class="star-popup" id="star-popup">
+      <div class="star-note" id="star-note">
+        <div class="star-note-icon" id="star-note-icon">✦</div>
+        <p class="star-note-text" id="star-note-text"></p>
+        <button class="star-close" id="star-close">close ✕</button>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════════════════════
+       PAGE 3 — WHY YOU'RE BUILT DIFFERENT
+  ══════════════════════════════════════════════════════════════════════ -->
+  <section id="built-diff" class="page page-built-diff">
+    <div class="section-aurora-glow glow-green"></div>
+    <h2 class="section-title">Why You're Built Different 💅</h2>
+    <p class="section-sub">tap a card to flip it</p>
+    <div class="cards-grid" id="cards-grid">
+
+      <div class="flip-card" id="fc1">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <span class="card-icon">🎸</span>
+            <span class="card-label">Guitar Pro</span>
+          </div>
+          <div class="flip-back" style="--aurora-a:#00f5d4; --aurora-b:#7B2FBE">
+            <p>Hearing you play is literally the best thing. I could listen all day. No cap.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card" id="fc2">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <span class="card-icon">📞</span>
+            <span class="card-label">Always Picks Up</span>
+          </div>
+          <div class="flip-back" style="--aurora-a:#6cd3fc; --aurora-b:#7B2FBE">
+            <p>3am? She's there. Bad day? She's there. Random vent session? Already picked up.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card" id="fc3">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <span class="card-icon">🎮</span>
+            <span class="card-label">Gaming Legend</span>
+          </div>
+          <div class="flip-back" style="--aurora-a:#ff70a6; --aurora-b:#00dfc1">
+            <p>Even when I lose at Roblox minigames you somehow make it the funniest thing ever 😭</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card" id="fc4">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <span class="card-icon">☕</span>
+            <span class="card-label">Study Buddy</span>
+          </div>
+          <div class="flip-back" style="--aurora-a:#00dfc1; --aurora-b:#6cd3fc">
+            <p>You literally just exist on screen and it makes studying 10x easier. That's a superpower.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card" id="fc5">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <span class="card-icon">🌙</span>
+            <span class="card-label">3am Friend</span>
+          </div>
+          <div class="flip-back" style="--aurora-a:#7B2FBE; --aurora-b:#ff70a6">
+            <p>Most people sleep. You're out here keeping me company at ungodly hours. Legend behavior.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card" id="fc6">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <span class="card-icon">😂</span>
+            <span class="card-label">Funniest Person</span>
+          </div>
+          <div class="flip-back" style="--aurora-a:#26fedc; --aurora-b:#ff70a6">
+            <p>I literally cannot stay in a bad mood when you're around. It should be illegal.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════════════════════
+       PAGE 4 — BESTIE VOUCHERS
+  ══════════════════════════════════════════════════════════════════════ -->
+  <section id="vouchers" class="page page-vouchers">
+    <div class="section-aurora-glow glow-teal"></div>
+    <div class="section-aurora-glow glow-purple"></div>
+    <h2 class="section-title">Bestie Vouchers 🎟️</h2>
+    <p class="section-sub">these are real — tap any one to redeem it</p>
+
+    <div class="vouchers-grid" id="vouchers-grid">
+
+      <!-- Voucher 1 -->
+      <div class="voucher" id="v1" style="--v-color:#00f5d4; --v-color2:#7B2FBE;">
+        <div class="voucher-left">
+          <div class="voucher-icon">🎮</div>
+        </div>
+        <div class="voucher-divider"><div class="notch top"></div><div class="notch bottom"></div></div>
+        <div class="voucher-right">
+          <div class="voucher-tag">VALID: ANYTIME &nbsp;·&nbsp; EXPIRES: NEVER</div>
+          <div class="voucher-title">Drop Everything<br>&amp; Play Roblox</div>
+          <div class="voucher-desc">No matter what I'm doing. Just say the word.</div>
+          <button class="voucher-btn" data-original="Redeem 🎟️">Redeem 🎟️</button>
+        </div>
+        <div class="voucher-stamp">
+          <div class="voucher-stamp-inner">
+            <span class="stamp-text">REDEEMED</span>
+            <span class="stamp-check">✓</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Voucher 2 -->
+      <div class="voucher" id="v2" style="--v-color:#ff70a6; --v-color2:#6cd3fc;">
+        <div class="voucher-left">
+          <div class="voucher-icon">🌙</div>
+        </div>
+        <div class="voucher-divider"><div class="notch top"></div><div class="notch bottom"></div></div>
+        <div class="voucher-right">
+          <div class="voucher-tag">VALID: 3AM &nbsp;·&nbsp; ALSO VALID: ALWAYS</div>
+          <div class="voucher-title">Instant Vent Session<br>— No Judgment</div>
+          <div class="voucher-desc">Say anything. I'm already listening.</div>
+          <button class="voucher-btn" data-original="Redeem 🎟️">Redeem 🎟️</button>
+        </div>
+        <div class="voucher-stamp">
+          <div class="voucher-stamp-inner">
+            <span class="stamp-text">REDEEMED</span>
+            <span class="stamp-check">✓</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Voucher 3 -->
+      <div class="voucher" id="v3" style="--v-color:#6cd3fc; --v-color2:#00f5d4;">
+        <div class="voucher-left">
+          <div class="voucher-icon">📚</div>
+        </div>
+        <div class="voucher-divider"><div class="notch top"></div><div class="notch bottom"></div></div>
+        <div class="voucher-right">
+          <div class="voucher-tag">VALID: EXAM SEASON &nbsp;·&nbsp; GUARANTEED RESULT: MAYBE</div>
+          <div class="voucher-title">Force Me to Actually<br>Study (I'll Listen)</div>
+          <div class="voucher-desc">You have full permission to drag me on a study call.</div>
+          <button class="voucher-btn" data-original="Redeem 🎟️">Redeem 🎟️</button>
+        </div>
+        <div class="voucher-stamp">
+          <div class="voucher-stamp-inner">
+            <span class="stamp-text">REDEEMED</span>
+            <span class="stamp-check">✓</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Voucher 4 -->
+      <div class="voucher" id="v4" style="--v-color:#7B2FBE; --v-color2:#ff70a6;">
+        <div class="voucher-left">
+          <div class="voucher-icon">🎸</div>
+        </div>
+        <div class="voucher-divider"><div class="notch top"></div><div class="notch bottom"></div></div>
+        <div class="voucher-right">
+          <div class="voucher-tag">VALID: WHENEVER &nbsp;·&nbsp; GENRE: YOUR CHOICE</div>
+          <div class="voucher-title">Play Me One Song<br>on Guitar</div>
+          <div class="voucher-desc">Any song. I'll shut up and just enjoy it.</div>
+          <button class="voucher-btn" data-original="Redeem 🎟️">Redeem 🎟️</button>
+        </div>
+        <div class="voucher-stamp">
+          <div class="voucher-stamp-inner">
+            <span class="stamp-text">REDEEMED</span>
+            <span class="stamp-check">✓</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Voucher 5 -->
+      <div class="voucher" id="v5" style="--v-color:#26fedc; --v-color2:#ff70a6;">
+        <div class="voucher-left">
+          <div class="voucher-icon">🤝</div>
+        </div>
+        <div class="voucher-divider"><div class="notch top"></div><div class="notch bottom"></div></div>
+        <div class="voucher-right">
+          <div class="voucher-tag">VALID: ONE TIME &nbsp;·&nbsp; NO QUESTIONS ASKED</div>
+          <div class="voucher-title">One Free Pass —<br>Just Because</div>
+          <div class="voucher-desc">Whatever you need. No explanation needed. Done.</div>
+          <button class="voucher-btn" data-original="Redeem 🎟️">Redeem 🎟️</button>
+        </div>
+        <div class="voucher-stamp">
+          <div class="voucher-stamp-inner">
+            <span class="stamp-text">REDEEMED</span>
+            <span class="stamp-check">✓</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════════════
+       PAGE 5 — I'M SORRY
+  ══════════════════════════════════════════════════════════════════════ -->
+  <section id="sorry" class="page page-sorry">
+    <div class="section-aurora-glow glow-soft"></div>
+    <h2 class="section-title">Hey, Sorry About That 🙏</h2>
+    <div class="verdict-card" id="verdict-card">
+      <div class="verdict-doodles">✦ ✦ ✦</div>
+      <div class="verdict-body">
+        <p>I know I got a little too much sometimes.</p>
+        <p class="verdict-sign">
+          Like wanting all your time — all the calls, all the games,
+          all of it — just for me. And getting upset when things didn't
+          go that way. That wasn't fair to you.
+        </p>
+        <p class="verdict-sign">
+          And honestly? A lot of it comes from my past.
+          Certain things just remind me of stuff I've been through —
+          and when that hits, I can't really hold it together the way I want to.
+          It just spills out. And you happened to be there for all of it.
+        </p>
+        <p class="verdict-sign">
+          I don't want to be that person. I really don't.
+          You never made me feel bad for anything — and I should've
+          been the same for you.
+        </p>
+        <p class="verdict-sign">
+          So yeah — <strong>sorry for that.</strong> I mean it.</p>
+        <div class="verdict-signature">— still me, just trying to be better 🫶</div>
+      </div>
+    </div>
+    <button class="btn-primary btn-forgive" id="forgive-btn">
+      We good? 🤝
+    </button>
+    <div class="forgiven-msg" id="forgiven-msg">
+      Always 💛
+    </div>
+    <!-- Confetti container -->
+    <div class="confetti-container" id="confetti-container"></div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════════════
+       PAGE 6 — THANK YOU
+  ══════════════════════════════════════════════════════════════════════ -->
+  <section id="thankyou" class="page page-thankyou">
+    <div class="bokeh-container" id="bokeh-container"></div>
+    <h2 class="section-title glow-title">Thank You, For Real 💛</h2>
+    <div class="letter-card" id="letter-card">
+      <div class="letter-lines"></div>
+      <div class="letter-content">
+        <p class="letter-greeting">To my favourite person,</p>
+        <p>I don't think I say this enough — but thank you. For real. Thank you for being the kind of person who just... shows up. Every single time. Whether it was a random 3am spiral, a Minecraft night, an "are you free for a call?" that turned into hours — you were there.</p>
+        <p>Thank you for letting me listen to you play guitar (seriously it's so good). Thank you for studying with me even when we both barely studied. Thank you for all the Roblox chaos and the Minecraft adventures and the video calls that never had an end time.</p>
+        <p>You love in the most genuine, no-drama, just-there kind of way. And I genuinely don't know what I'd do without that.</p>
+        <p>So yeah. This whole thing is just me saying — <strong>I see you. I appreciate you. And I'm really lucky you're my person.</strong></p>
+        <p class="letter-closing">With so much gratitude,<br/><em>Your very lucky bestie 🌌</em></p>
+      </div>
+      <div class="wax-seal">💛</div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
